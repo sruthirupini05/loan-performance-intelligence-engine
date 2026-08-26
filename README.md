@@ -1,9 +1,10 @@
 ﻿# 🛡️ Loan Performance Intelligence Engine (LPIE)
 ### Intain FinTech Challenge 2026 — AI Risk Track Prototype
 
+[![Live Demo](https://img.shields.io/badge/Live_Cloud_Demo-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white)](https://sruthirupini05.github.io/loan-performance-intelligence-engine/)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/sruthirupini05/loan-performance-intelligence-engine)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square&logo=fastapi)](http://127.0.0.1:8000/docs)
-[![React](https://img.shields.io/badge/Frontend-React_18-61DAFB?style=flat-square&logo=react)](http://localhost:5173)
+[![React](https://img.shields.io/badge/Frontend-React_18-61DAFB?style=flat-square&logo=react)](https://sruthirupini05.github.io/loan-performance-intelligence-engine/)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-3776AB?style=flat-square&logo=python)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
@@ -11,13 +12,14 @@
 
 ---
 
-## 🌐 Live Running Links (Local Workstation)
+## 🌐 Live Running Links
 
-| Service | Live URL | Description |
+| Deployment | Live URL | Description |
 | :--- | :--- | :--- |
-| 💻 **Frontend Financial Workstation** | [http://localhost:5173](http://localhost:5173) | 12 interactive views (Data Quality, Portfolio, Risk Explorer, Anomaly Center, What-If Lab, Reviewer Copilot, Audit Trail) |
+| 🚀 **Permanent Cloud Live Demo** | **[https://sruthirupini05.github.io/loan-performance-intelligence-engine/](https://sruthirupini05.github.io/loan-performance-intelligence-engine/)** | **Production React 18 Financial Risk Workstation (12 Interactive Views)** |
+| 💻 **Local Frontend Workstation** | [http://localhost:5173](http://localhost:5173) | Local development dashboard server |
 | 🛡️ **FastAPI OpenAPI Interactive Docs** | [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) | Interactive Swagger UI testing all REST API endpoints |
-| 🩺 **Backend Health & Diagnostics Probe** | [http://127.0.0.1:8000/api/health](http://127.0.0.1:8000/api/health) | Subsystem telemetry & microservice readiness probes |
+| 🩺 **Backend Health & Diagnostics** | [http://127.0.0.1:8000/api/health](http://127.0.0.1:8000/api/health) | Subsystem telemetry & microservice readiness probes |
 
 ---
 
