@@ -1,12 +1,12 @@
 ﻿# 🛡️ Loan Performance Intelligence Engine (LPIE)
 ### Intain FinTech Challenge 2026 — AI Risk Track Prototype
 
-[![Live Demo](https://img.shields.io/badge/Live_Cloud_Demo-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white)](https://sruthirupini05.github.io/loan-performance-intelligence-engine/)
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/sruthirupini05/loan-performance-intelligence-engine)
-[![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square&logo=fastapi)](http://127.0.0.1:8000/docs)
-[![React](https://img.shields.io/badge/Frontend-React_18-61DAFB?style=flat-square&logo=react)](https://sruthirupini05.github.io/loan-performance-intelligence-engine/)
-[![Python 3.9](https://img.shields.io/badge/Python-3.9-3776AB?style=flat-square&logo=python)](https://python.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white)](https://sruthirupini05.github.io/loan-performance-intelligence-engine/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sruthirupini05/loan-performance-intelligence-engine)
+[![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](http://127.0.0.1:8000/docs)
+[![React](https://img.shields.io/badge/Frontend-React_18-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)](https://sruthirupini05.github.io/loan-performance-intelligence-engine/)
+[![Python](https://img.shields.io/badge/Python-3.9-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![License](https://img.shields.io/badge/License-MIT-eab308?style=for-the-badge)](LICENSE)
 
 > An enterprise financial risk intelligence platform engineered with a **deterministic Machine Learning core**, strict **time-aware validation**, **post-hoc probability calibration**, **multivariate anomaly isolation**, **SHAP game-theoretic explainability**, **dynamic macroeconomic stress testing**, and an **auditable Underwriting Reviewer Copilot layer**.
 
