@@ -1,0 +1,13 @@
+﻿services:
+  - type: web
+    name: lpie-backend
+    env: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:///./lpie.db
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: DEMO_DATA_PATH
+        value: data/demo/demo_loans.csv

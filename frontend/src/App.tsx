@@ -1,5 +1,5 @@
-import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+﻿import React from "react";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import { Sidebar } from "./components/layout/Sidebar";
 import { Overview } from "./pages/Overview";
 import { DataQuality } from "./pages/DataQuality";
