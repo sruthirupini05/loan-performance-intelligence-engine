@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./lpie.db
+      - LLM_PROVIDER=gemini
+      - DEMO_DATA_PATH=data/demo/demo_loans.csv
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+
+  frontend:
+    image: nginx:alpine
+    ports:
+      - "3000:80"
+    volumes:
+      - ./frontend/dist:/usr/share/nginx/html
+    depends_on:
+      - backend
