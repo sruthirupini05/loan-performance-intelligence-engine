@@ -1,7 +1,23 @@
-# 🛡️ Loan Performance Intelligence Engine (LPIE)
+﻿# 🛡️ Loan Performance Intelligence Engine (LPIE)
 ### Intain FinTech Challenge 2026 — AI Risk Track Prototype
 
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/sruthirupini05/loan-performance-intelligence-engine)
+[![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square&logo=fastapi)](http://127.0.0.1:8000/docs)
+[![React](https://img.shields.io/badge/Frontend-React_18-61DAFB?style=flat-square&logo=react)](http://localhost:5173)
+[![Python 3.9](https://img.shields.io/badge/Python-3.9-3776AB?style=flat-square&logo=python)](https://python.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+
 > An enterprise financial risk intelligence platform engineered with a **deterministic Machine Learning core**, strict **time-aware validation**, **post-hoc probability calibration**, **multivariate anomaly isolation**, **SHAP game-theoretic explainability**, **dynamic macroeconomic stress testing**, and an **auditable Underwriting Reviewer Copilot layer**.
+
+---
+
+## 🌐 Live Running Links (Local Workstation)
+
+| Service | Live URL | Description |
+| :--- | :--- | :--- |
+| 💻 **Frontend Financial Workstation** | [http://localhost:5173](http://localhost:5173) | 12 interactive views (Data Quality, Portfolio, Risk Explorer, Anomaly Center, What-If Lab, Reviewer Copilot, Audit Trail) |
+| 🛡️ **FastAPI OpenAPI Interactive Docs** | [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) | Interactive Swagger UI testing all REST API endpoints |
+| 🩺 **Backend Health & Diagnostics Probe** | [http://127.0.0.1:8000/api/health](http://127.0.0.1:8000/api/health) | Subsystem telemetry & microservice readiness probes |
 
 ---
 
@@ -40,6 +56,7 @@
 4. **Decoupled Anomaly vs Credit Risk:** Distinguishes high-risk normal subprime borrowers from low-risk anomalous structuring/fraud risks via Isolation Forest & Local Outlier Factor ensembles across 4 quadrants.
 5. **Game-Theoretic SHAP Explainability:** Extracts positive risk drivers and protective buffers for every individual contract.
 6. **Dynamic Macroeconomic Shock Simulator:** Re-runs perturbed borrower parameters through the entire feature transformation pipeline.
+7. **Underwriting Reviewer Copilot:** Contextual AI assistant grounded in deterministic feature attributions.
 
 ---
 
@@ -76,8 +93,8 @@ python tools/benchmark_pipeline.py --rows 10000
 
 ---
 
-## 📊 Benchmark Summary
-- **10,000 Loan Cohort Throughput:** 2,943 rows/second
+## 📊 Benchmark Summary (10,000 Loan Cohort)
+- **Throughput:** 2,943 rows/second
 - **End-to-End Pipeline Execution Time:** 3.40 seconds
 - **Peak Memory Usage:** 184.9 MB
 - **Calibrated Brier Score Reduction:** 16.6% improvement
