@@ -2,10 +2,47 @@ import numpy as np
 import pandas as pd
 import hashlib
 from typing import Dict, Any, List, Optional
+
 from backend.app.core.config import settings
 from backend.app.services.model_service import ModelService
 from backend.app.explainability.shap_explainer import ShapExplainerEngine
 from backend.app.scenarios.engine import ScenarioEngine
+
+def safe_float(value, default=0.0):
+    """
+    Safely convert messy financial values to float.
+    Handles values such as:
+    - 20.42%
+    - 20.42
+    - 1,250.50
+    - None
+    - NaN
+    """
+    if value is None:
+        return default
+
+    try:
+        if pd.isna(value):
+            return default
+    except (TypeError, ValueError):
+        pass
+
+    try:
+        if isinstance(value, str):
+            value = value.strip()
+
+            if value.endswith("%"):
+                value = value[:-1].strip()
+
+            value = value.replace(",", "")
+
+            if value == "":
+                return default
+
+        return float(value)
+
+    except (ValueError, TypeError):
+        return default
 
 class LoanService:
     @staticmethod
@@ -50,15 +87,15 @@ class LoanService:
         for _, row in page_df.iterrows():
             loans.append({
                 "loan_id": str(row.get("loan_id", "N/A")),
-                "loan_amnt": float(row.get("loan_amnt", 0.0)),
+                "loan_amnt": safe_float(row.get("loan_amnt", 0.0)),
                 "term": str(row.get("term", "36 months")),
-                "int_rate": float(row.get("int_rate", 0.0)),
-                "installment": float(row.get("installment", 0.0)),
+                "int_rate": safe_float(row.get("int_rate", 0.0)),
+                "installment": safe_float(row.get("installment", 0.0)),
                 "grade": str(row.get("grade", "N/A")),
-                "annual_inc": float(row.get("annual_inc", 0.0)) if pd.notna(row.get("annual_inc")) else None,
+                "annual_inc": safe_float(row.get("annual_inc", 0.0)) if pd.notna(row.get("annual_inc")) else None,
                 "home_ownership": str(row.get("home_ownership", "N/A")),
-                "dti": float(row.get("dti", 0.0)) if pd.notna(row.get("dti")) else None,
-                "fico_score": float(row.get("fico_score", 690.0)) if "fico_score" in row else float(row.get("fico_range_low", 690.0)),
+                "dti": safe_float(row.get("dti", 0.0)) if pd.notna(row.get("dti")) else None,
+                "fico_score": safe_float(row.get("fico_score", 690.0)) if "fico_score" in row else safe_float(row.get("fico_range_low", 690.0)),
                 "calibrated_pd": float(row["calibrated_pd"]),
                 "risk_band": str(row["risk_band"]),
                 "anomaly_score": float(row["anomaly_score"]),

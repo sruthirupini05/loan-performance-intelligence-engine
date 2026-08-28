@@ -17,7 +17,7 @@ export const Portfolio: React.FC = () => {
 
   const loadPortfolio = async () => {
     try {
-      const res = await fetchLoans({ limit: 1000 });
+      const res = await fetchLoans({ limit: 100 });
       if (res && res.loans) {
         setLoans(res.loans);
       }

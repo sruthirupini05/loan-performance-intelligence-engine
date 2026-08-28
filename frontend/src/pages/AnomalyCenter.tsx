@@ -16,7 +16,7 @@ export const AnomalyCenter: React.FC = () => {
 
   const loadData = async () => {
     try {
-      const res = await fetchLoans({ limit: 500 });
+      const res = await fetchLoans({ limit: 100 });
       if (res && res.loans) setLoans(res.loans);
     } catch (err) {
       console.error(err);
